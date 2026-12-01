@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/omar-920/Embeeded-LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/omar-920/Embeeded-LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0338-counting-bits](https://github.com/omar-920/Embeeded-LeetCode-Solutions/tree/main/0338-counting-bits/) | Easy |
 ## Recursion
@@ -24,4 +25,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0338-counting-bits](https://github.com/omar-920/Embeeded-LeetCode-Solutions/tree/main/0338-counting-bits/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/omar-920/Embeeded-LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
 <!---LeetCode Topics End-->
