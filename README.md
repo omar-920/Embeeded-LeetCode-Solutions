@@ -7,4 +7,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0717-1-bit-and-2-bit-characters](https://github.com/omar-920/Embeeded-LeetCode-Solutions/tree/main/0717-1-bit-and-2-bit-characters/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/omar-920/Embeeded-LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/omar-920/Embeeded-LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/omar-920/Embeeded-LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
