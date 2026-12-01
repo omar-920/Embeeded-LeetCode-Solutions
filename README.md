@@ -1,2 +1,10 @@
 # Embeeded-LeetCode-Solutions
 Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0717-1-bit-and-2-bit-characters](https://github.com/omar-920/Embeeded-LeetCode-Solutions/tree/main/0717-1-bit-and-2-bit-characters/) | Easy |
+<!---LeetCode Topics End-->
